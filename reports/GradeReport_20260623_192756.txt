@@ -1,0 +1,26 @@
+============================================================
+         STUDENT GRADE TRACKER — SUMMARY REPORT
+         Generated: 23 Jun 2026, 07:27 PM
+============================================================
+
+ID         Name                 Average  Highest  Lowest   Grade  GPA  Status
+---------------------------------------------------------------------------
+STU-1004   Karan Patel          98.67    100.00   97.00    A      4.0  PASS  
+STU-1006   Tejas Kolhe          98.00    98.00    98.00    A      4.0  PASS  
+STU-1001   Aanya Sharma         91.67    95.00    88.00    A      4.0  PASS  
+STU-1002   Rahul Mehta          75.67    81.00    70.00    C      2.0  PASS  
+STU-1003   Priya Iyer           57.67    60.00    55.00    F      0.0  FAIL  
+STU-1005   Sneha Joshi          48.33    52.00    45.00    F      0.0  FAIL  
+---------------------------------------------------------------------------
+
+CLASS STATISTICS
+----------------------------------------
+Total Students   : 6
+Class Average    : 78.34
+Top Performer    : Karan Patel (98.67)
+Needs Improvement: Sneha Joshi (48.33)
+Passed           : 4  |  Failed: 2
+
+============================================================
+                   END OF REPORT
+============================================================
